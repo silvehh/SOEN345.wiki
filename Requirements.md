@@ -2,9 +2,9 @@
 
 Users should be able to:
 
-a. register using email or phone number\n
-b. view a list of available events\n
-c. search and filter events by date, location, or category\n
+a. register using email or phone number
+b. view a list of available events
+c. search and filter events by date, location, or category
 d. cancel reservations
 e. receive confirmations via email or SMS
 
