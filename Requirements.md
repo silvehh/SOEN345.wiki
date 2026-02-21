@@ -1,21 +1,18 @@
-**Functional Requirements**
+# Requirements
 
-Users should be able to:
+## Functional Requirements – Users
+- Register using email or phone number
+- View a list of available events
+- Search and filter events by date, location, or category
+- Cancel reservations
+- Receive confirmations via email or SMS
 
-a. register using email or phone number
-b. view a list of available events
-c. search and filter events by date, location, or category
-d. cancel reservations
-e. receive confirmations via email or SMS
+## Functional Requirements – Admins
+- Add a new event
+- Edit an existing event
+- Cancel an event
 
-Administrators should be able to:
-a. add new event
-b. edit an existing event
-c. cancel an event
-
-
-**Non Functional Requirements**
-
-a. The system should support concurrent users without performance degradation
-b. The system should be cloud based that ensures high availability
-c. The UI should be simple and user-friendly 
+## Non-Functional Requirements
+- Support concurrent users without performance degradation
+- Cloud-based for high availability
+- Simple and user-friendly UI
