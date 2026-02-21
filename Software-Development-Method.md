@@ -10,9 +10,3 @@ We are using Scrum with 2-week sprints.
 - Developers: all members
 
 ## Sprint Schedule
-| Sprint | Dates | Goal |
-|--------|-------|------|
-| Sprint 1 | Feb – Mar | UI screens, project setup |
-| Sprint 2 | Mar | Backend, authentication |
-| Sprint 3 | Mar – Apr | Testing, integration |
-| Sprint 4 | Apr | Final polish, report |
