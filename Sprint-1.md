@@ -11,6 +11,7 @@
 ## Mockups
 <img width="235" height="439" alt="Screenshot 2026-02-21 at 1 37 33 PM" src="https://github.com/user-attachments/assets/6354ff2a-6d25-4d23-9512-a19c7822737c" />
 <img width="221" height="404" alt="Screenshot 2026-02-21 at 1 37 49 PM" src="https://github.com/user-attachments/assets/0e033cd1-70da-4c44-9b88-2b897e4a26e6" />
+
 [Mockups](https://www.figma.com/design/3iDVKxWd8QY0cjG0JjTQvB/Free-Iphone-13-and-Android-Mockups--Community-?node-id=102-724&t=Rhh4RoUypbi5wUZd-1)
 
 ## What's Next (Sprint 2)
