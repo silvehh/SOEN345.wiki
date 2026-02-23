@@ -1,7 +1,7 @@
 # System Design
 
 ## Architecture Overview
-[insert diagram here]
+
 
 ## Main Components
 - RegisterActivity – handles user registration
