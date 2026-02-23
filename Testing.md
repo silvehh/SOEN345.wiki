@@ -61,7 +61,7 @@ Our testing approach will follow the Agile principles of the Scrum methodology, 
 - **Objective:** To verify the correctness of individual software components (e.g., classes, methods) in isolation.
 - **Responsibility:** Developers are responsible for writing and executing unit tests. (TODO: might change)
 - **Approach:**
-    - Use **JUnit 5** as the testing framework.
+    - Use **JUnit 4** as the testing framework.
     - Mock external dependencies (like database repositories or notification services) using Mockito or similar.
     - Aim for high code coverage (e.g., >80%) on critical business logic, such as the reservation algorithm, pricing calculations, and validation rules.
     - Tests will be integrated into the CI/CD pipeline (GitHub Actions) to run automatically on every code push.
@@ -98,7 +98,7 @@ The following documents and artifacts will be produced as part of the testing pr
 6.  **CI/CD Pipeline Logs:** Evidence of automated test runs and builds from GitHub Actions.
 
 ### Testing Tools
-- **Unit Testing:** JUnit 5, Mockito.
+- **Unit Testing:** JUnit 4, Mockito.
 - **Functional & Integration Testing:** Postman (for API testing), Selenium (for browser-based UI testing - optional).
 - **Performance Testing:** Apache JMeter.
 - **CI/CD:** GitHub Actions.
