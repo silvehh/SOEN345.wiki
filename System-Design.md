@@ -10,7 +10,10 @@
 - [Database] – stores users and events
 
 ## UML – Use Case Diagram
-[insert diagram]
+![Use Case Diagram](docs/diagrams/use-case.png)
 
 ## UML – Class Diagram
-[insert diagram]
+![Class Diagram](docs/diagrams/class diagram.png)
+
+## UML – Sequence Diagram
+![Sequence Diagram](docs/diagrams/Sequence diagram.png)
