@@ -5,8 +5,8 @@
 We are using Scrum with 2-week sprints.
 
 ## Roles
-- Product Owner: [name]
-- Scrum Master: [name]
+- Product Owner: Amro Atique
+- Scrum Master: Yousef Bisharah
 - Developers: all members
 
 ## Sprint Schedule
