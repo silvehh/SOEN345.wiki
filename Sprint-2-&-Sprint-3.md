@@ -68,7 +68,7 @@ Sprint 2 focused on implementing core user and admin functionality: displaying t
 **20/20 tests passing**
 
 Tests written for LandingActivity, AddEventActivity, AdminDashboardActivity 
-Located in app/src/androidTest/
+
 
 ### Individual Test Breakdown
 <img width="800" alt="Screenshot 2026-03-15 at 12 55 09 PM" src="https://github.com/user-attachments/assets/97e964ce-00d2-4a0a-b3e2-a7e886ed7772" />
