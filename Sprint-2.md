@@ -49,10 +49,10 @@ Sprint 2 focused on implementing core user and admin functionality: displaying t
 [add-screenshot-here]
 
 ### Admin Dashboard
-<img width="720" height="1280" alt="Screenshot_20260315_125351" src="https://github.com/user-attachments/assets/1b308fe8-e04a-4969-91ba-c9101d96ab14" />
+<img width="200" alt="Screenshot_20260315_125351" src="https://github.com/user-attachments/assets/1b308fe8-e04a-4969-91ba-c9101d96ab14" />
 
 ### Add Event
-<img width="720" height="1280" alt="Screenshot_20260315_125431" src="https://github.com/user-attachments/assets/c680742c-0ed8-4bae-9988-db425ebb8d14" />
+<img width="200" alt="Screenshot_20260315_125431" src="https://github.com/user-attachments/assets/c680742c-0ed8-4bae-9988-db425ebb8d14" />
 
 
 ### Edit Event
@@ -71,5 +71,5 @@ Tests written for LandingActivity, AddEventActivity, AdminDashboardActivity
 Located in app/src/androidTest/
 
 ### Individual Test Breakdown
-<img width="1233" height="555" alt="Screenshot 2026-03-15 at 12 55 09 PM" src="https://github.com/user-attachments/assets/97e964ce-00d2-4a0a-b3e2-a7e886ed7772" />
+<img width="800" alt="Screenshot 2026-03-15 at 12 55 09 PM" src="https://github.com/user-attachments/assets/97e964ce-00d2-4a0a-b3e2-a7e886ed7772" />
 
