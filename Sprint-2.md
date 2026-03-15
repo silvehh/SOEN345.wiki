@@ -43,7 +43,7 @@ Sprint 2 focused on implementing core user and admin functionality: displaying t
 ## App Screenshots
 
 ### Landing page 
-<img width="720" height="1280" alt="Screenshot_20260315_124831" src="https://github.com/user-attachments/assets/a5b15ec0-a244-481f-96c8-38005ead03fe" />
+<img width="200" alt="Screenshot_20260315_124831" src="https://github.com/user-attachments/assets/a5b15ec0-a244-481f-96c8-38005ead03fe" />
 
 ### Event List
 [add-screenshot-here]
