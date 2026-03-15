@@ -14,4 +14,3 @@
 
 [Mockups](https://www.figma.com/design/3iDVKxWd8QY0cjG0JjTQvB/Free-Iphone-13-and-Android-Mockups--Community-?node-id=102-724&t=Rhh4RoUypbi5wUZd-1)
 
-## What's Next (Sprint 2)
