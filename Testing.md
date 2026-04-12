@@ -38,7 +38,7 @@ The following items will be subjected to testing:
 - **FR5:** Cancel Reservation
 - **FR6:** Receive Confirmations
 
-**Administrator Features:
+**Administrator Features:**
 - **FR7:** Add New Event
 - **FR8:** Edit Existing Event
 - **FR9:** Cancel an Event
