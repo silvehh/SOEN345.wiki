@@ -86,17 +86,15 @@ Our testing approach will follow the Agile principles of the Scrum methodology, 
 The following documents and artifacts will be produced as part of the testing process:
 1.  **Master Test Plan:** This document.
 2.  **Unit Test Code:** Java classes containing JUnit tests.
-3.  **Test Case Specifications:** Detailed document with all functional and integration test cases, results, and screenshots.
-4.  **Defect Reports:** Log of all identified bugs, including steps to reproduce, severity, and status (managed via GitHub Issues).
-5.  **Test Summary Report:** A final report summarizing testing activities, results, coverage, and any outstanding risks. This will be included in the final project report.
-6.  **CI/CD Pipeline Logs:** Evidence of automated test runs and builds from GitHub Actions.
+3.  **Test Summary Report:** A final report summarizing testing activities, results, coverage, and any outstanding risks. This will be included in the final project report.
+4.  **CI/CD Pipeline Logs:** Evidence of automated test runs and builds from GitHub Actions.
 
 ### Testing Tools
 - **Unit Testing:** JUnit 4.
 - **Functional & Integration Testing:** Postman (for API testing).
 - **Performance Testing:** Apache JMeter.
 - **UI Testing**: Espresso.
-- **Instrumentation Tests on Emulator**: AndroidX
+- **Instrumentation Tests on Emulator**: AndroidX.
 - **CI/CD:** GitHub Actions.
 - **Version Control:** Git/GitHub.
 - **Project Management & Bug Tracking:** GitHub Projects and Issues.
@@ -117,11 +115,3 @@ The following documents and artifacts will be produced as part of the testing pr
     - Coordinate testing efforts and track defects.
     - Lead performance testing activities.
     - Compile the final Test Summary Report.
-
-## Unit Tests
-
-
-## UI / Espresso Tests
-
-
-## Test Coverage
