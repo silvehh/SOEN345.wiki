@@ -95,8 +95,8 @@ The following documents and artifacts will be produced as part of the testing pr
 - **Unit Testing:** JUnit 4.
 - **Functional & Integration Testing:** Postman (for API testing).
 - **Performance Testing:** Apache JMeter.
-- UI Testing: Espresso.
-- Instrumentation Tests on Emulator: AndroidX
+- **UI Testing**: Espresso.
+- **Instrumentation Tests on Emulator**: AndroidX
 - **CI/CD:** GitHub Actions.
 - **Version Control:** Git/GitHub.
 - **Project Management & Bug Tracking:** GitHub Projects and Issues.
