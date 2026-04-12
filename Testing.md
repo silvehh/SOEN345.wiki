@@ -49,7 +49,7 @@ The following items will be subjected to testing:
 - **NFR3:** Usability
 
 ### Features Not to be Tested
-- Third-party libraries and frameworks (e.g., Java SDK, JUnit, Spring Boot) are assumed to be functional and are not tested directly.
+- Third-party libraries and frameworks (e.g., Java SDK, JUnit) are assumed to be functional and are not tested directly.
 - The underlying cloud infrastructure (e.g., the reliability of a specific cloud provider) is out of scope. We test our application's behavior on that infrastructure.
 - Payment gateway integration (if not part of the core requirements).
 
@@ -59,7 +59,7 @@ Our testing approach will follow the Agile principles of the Scrum methodology, 
 
 #### Unit and Component Testing
 - **Objective:** To verify the correctness of individual software components (e.g., classes, methods) in isolation.
-- **Responsibility:** Developers are responsible for writing and executing unit tests. (TODO: might change)
+- **Responsibility:** Developers are responsible for writing and executing unit tests.
 - **Approach:**
     - Use **JUnit 4** as the testing framework.
     - Mock external dependencies (like database repositories or notification services) using Mockito or similar.
@@ -73,12 +73,6 @@ Our testing approach will follow the Agile principles of the Scrum methodology, 
     - **Integration Testing:** Test the interaction between integrated components, such as the UI calling the backend API and the backend correctly querying the database.
     - **System Testing:** Test the fully integrated application from end to end. This involves executing test cases that cover all functional requirements (FR1 - FR9).
     - **User Acceptance Testing (UAT):** Team members will simulate the roles of both customers and administrators to validate the workflow and usability. Test results will be documented with steps, expected results, actual results, and screenshots.
-
-**Example Test Case Documentation:**
-
-| Test Case ID | Requirement | Description | Preconditions | Test Steps | Expected Result | Actual Result | Status | Screenshot |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| TC_FR4_001 | FR4: Reserve Tickets | Successfully reserve 2 tickets for a valid event. | 1. User is logged in. 2. An event "Concert A" with at least 2 tickets available exists. | 1. Navigate to event list. 2. Click on "Concert A". 3. Select quantity "2". 4. Click "Reserve". | Reservation is successful. User is shown a confirmation message. The user's reservations page shows the new reservation. | Pass | [Link to Screenshot] |
 
 #### Non-Functional Testing
 - **Objective:** To verify the system's attributes like performance, availability, and usability.
@@ -98,9 +92,11 @@ The following documents and artifacts will be produced as part of the testing pr
 6.  **CI/CD Pipeline Logs:** Evidence of automated test runs and builds from GitHub Actions.
 
 ### Testing Tools
-- **Unit Testing:** JUnit 4, Mockito.
-- **Functional & Integration Testing:** Postman (for API testing), Selenium (for browser-based UI testing - optional).
+- **Unit Testing:** JUnit 4.
+- **Functional & Integration Testing:** Postman (for API testing).
 - **Performance Testing:** Apache JMeter.
+- UI Testing: Espresso.
+- Instrumentation Tests on Emulator: AndroidX
 - **CI/CD:** GitHub Actions.
 - **Version Control:** Git/GitHub.
 - **Project Management & Bug Tracking:** GitHub Projects and Issues.
@@ -113,7 +109,7 @@ The following documents and artifacts will be produced as part of the testing pr
 
 ### Roles and Responsibilities
 - **All Team Members:**
-    - Write unit tests for their own code. (TODO: might change)
+    - Write unit tests for their own code.
     - Participate in code reviews to ensure testability.
     - Assist in functional and UAT.
 - **Testing Developer:**
@@ -121,14 +117,6 @@ The following documents and artifacts will be produced as part of the testing pr
     - Coordinate testing efforts and track defects.
     - Lead performance testing activities.
     - Compile the final Test Summary Report.
-
-### Risks and Contingencies
-- **Risk:** Insufficient time for thorough performance testing.
-    - **Contingency:** Prioritize performance tests for the most critical functions (event listing and reservation). Start performance test scripting early.
-- **Risk:** Integration issues between independently developed components.
-    - **Contingency:** Conduct frequent integration builds (multiple times a day) using the CI server. Create and maintain clear API contracts.
-- **Risk:** Low unit test coverage.
-    - **Contingency:** Enforce a code coverage rule in the CI pipeline (e.g., build fails if coverage drops below a threshold). Review coverage reports after each sprint.
 
 ## Unit Tests
 
