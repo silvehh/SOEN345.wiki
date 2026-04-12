@@ -2,7 +2,7 @@
 
 ## Tools
 - GitHub Actions for continuous integration
-- JUnit 5 for unit tests
+- JUnit 4 for unit tests
 
 ## Workflow
 
